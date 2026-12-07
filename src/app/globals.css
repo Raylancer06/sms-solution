@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #05121F;
+  --color-navy-900: #0A2239;
+  --color-navy-800: #103252;
+  --color-navy-700: #1B4973;
+  --color-navy-100: #E6EEF5;
+  --color-navy-50: #F3F7FA;
+
+  --color-orange-600: #D6510D;
+  --color-orange-500: #F26419;
+  --color-orange-400: #FF8240;
+  --color-orange-100: #FFE4D4;
+  --color-orange-50: #FFF4ED;
+
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #F8FAFC;
+    color: #0F172A;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle architectural grid for dark navy hero & banner sections */
+.bg-navy-grid {
+  background-color: #07192B;
+  background-image:
+    radial-gradient(circle at 80% 20%, rgba(242, 100, 25, 0.16) 0%, transparent 45%),
+    radial-gradient(circle at 15% 80%, rgba(27, 73, 115, 0.35) 0%, transparent 50%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* Subtle light dot pattern for light sections */
+.bg-light-dots {
+  background-image: radial-gradient(rgba(10, 34, 57, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Marquee animation for trusted sectors / compliance strip */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
