@@ -130,7 +130,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
     tagline: "Technical MEP, HVAC & Preventive Building Operations",
     description:
       "Complete soft and hard facility management keeping your commercial towers, IT parks, and industrial campuses running at peak efficiency with preventive maintenance.",
-    image: "/images/facility-housekeeping.jpg",
+    image: "/images/facility-management.jpg",
     iconName: "ShieldCheck",
     highlights: [
       "Preventive & breakdown MEP maintenance",
@@ -157,7 +157,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
     tagline: "Mechanized Sanitization, Pantry & Janitorial Excellence",
     description:
       "Trained, uniformed housekeeping teams equipped with eco-friendly chemicals and mechanized scrubbers to maintain spotless offices, hospitals, and residential complexes.",
-    image: "/images/facility-housekeeping.jpg",
+    image: "/images/housekeeping-services.jpg",
     iconName: "Sparkles",
     highlights: [
       "Eco-certified cleaning agents & modern machinery",
