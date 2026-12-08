@@ -42,12 +42,12 @@ export function Navbar() {
           <div className="flex items-center gap-4 truncate">
             <span className="inline-flex items-center gap-1.5 text-orange-400 font-medium">
               <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
-              <span className="hidden sm:inline">PSARA &amp; CLRA Compliant</span>
-              <span className="sm:hidden">PSARA Licensed</span>
+              <span className="hidden sm:inline">CLRA, EPF &amp; ESIC Compliant</span>
+              <span className="sm:hidden">Statutory Compliant</span>
             </span>
             <span className="hidden md:inline-flex items-center gap-1.5 text-slate-300">
               <MapPin className="w-3.5 h-3.5 text-orange-500" />
-              Noida, Greater Noida, Delhi NCR &amp; Pan-India
+              Burari, New Delhi &bull; Noida &bull; Delhi NCR &amp; Pan-India
             </span>
           </div>
           <div className="flex items-center gap-4 sm:gap-6 shrink-0">

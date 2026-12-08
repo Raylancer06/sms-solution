@@ -6,7 +6,7 @@ import { QuoteForm } from "@/components/QuoteForm";
 
 export const metadata = {
   title: "Contact Us",
-  description: "Contact SMS Solution for security guard services, skilled manpower supply, facility management, housekeeping, or nursing staff in Noida, Delhi NCR & Pan-India.",
+  description: "Contact Skilled Manpower Solution for skilled technicians, industrial & warehouse labour, office support, facility management, housekeeping, or nursing staff in Delhi NCR & Pan-India.",
 };
 
 export default function ContactPage() {
@@ -20,10 +20,10 @@ export default function ContactPage() {
               24/7 Deployment &amp; Operations Desk
             </span>
             <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight">
-              Let&apos;s Discuss Your Manpower &amp; Security Requirements
+              Let&apos;s Discuss Your Manpower &amp; Labour Requirements
             </h1>
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-              Reach out for a free site security audit, statutory wage breakup, and rapid deployment timeline.
+              Reach out for a free workforce requirement assessment, statutory wage breakup, and rapid deployment timeline.
             </p>
           </FadeUp>
         </div>

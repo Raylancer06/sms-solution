@@ -103,7 +103,7 @@ export default function CareersPage() {
                       Application Registered!
                     </h3>
                     <p className="text-sm text-slate-600">
-                      Thank you, <strong>{form.fullName}</strong>. Our Noida recruitment desk will call you for document verification &amp; induction for <strong>{selectedRole}</strong>.
+                      Thank you, <strong>{form.fullName}</strong>. Our Burari, Delhi recruitment desk will call you for document verification &amp; induction for <strong>{selectedRole}</strong>.
                     </p>
                     <button
                       type="button"
@@ -192,7 +192,7 @@ export default function CareersPage() {
                           <option>Fresher</option>
                           <option>1–3 Years</option>
                           <option>3–5 Years</option>
-                          <option>5+ Years / Ex-Army</option>
+                          <option>5+ Years / Supervisor</option>
                         </select>
                       </div>
                       <div>

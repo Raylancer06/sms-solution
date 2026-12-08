@@ -48,17 +48,17 @@ export default function HomePage() {
             >
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/15 border border-orange-500/35 text-orange-400 text-xs font-semibold tracking-wide">
                 <ShieldCheck className="w-4 h-4 shrink-0" />
-                PSARA Licensed &bull; 100% EPF/ESIC Compliant &bull; Pan-India
+                CLRA &amp; EPF/ESIC Compliant &bull; Delhi NCR &amp; Pan-India
               </div>
 
               <h1 className="font-display text-4xl sm:text-5xl lg:text-[54px] font-bold leading-[1.12] tracking-tight">
                 Skilled Manpower.{" "}
-                <span className="text-orange-400">Disciplined Security.</span>{" "}
+                <span className="text-orange-400">Reliable Labour.</span>{" "}
                 Complete Facility Care.
               </h1>
 
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
-                <strong className="text-white">{COMPANY.name}</strong> ({COMPANY.fullName}) deploys police-verified security guards, trade-tested industrial manpower, mechanized housekeeping, and qualified nursing staff across Noida, Delhi NCR, and India.
+                <strong className="text-white">{COMPANY.name}</strong> deploys trade-tested technicians, industrial &amp; warehouse labour, office support staff, mechanized housekeeping, and qualified nursing personnel across Delhi, Noida, Delhi NCR, and India.
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -103,8 +103,8 @@ export default function HomePage() {
             >
               <div className="relative h-[340px] sm:h-[430px] rounded-2xl overflow-hidden border border-white/15 shadow-2xl shadow-black/40 group">
                 <Image
-                  src="/images/hero-manpower-security.jpg"
-                  alt="SMS Solution uniformed security supervisor and skilled facility engineer"
+                  src="/images/hero-manpower-labour.jpg"
+                  alt="Skilled Manpower Solution technicians, office coordinators, and facility workforce"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   priority
@@ -120,10 +120,10 @@ export default function HomePage() {
                 >
                   <div>
                     <div className="text-xs font-bold uppercase tracking-wider text-orange-400">
-                      Noida &amp; Delhi NCR Hub
+                      Delhi NCR &amp; Pan-India Hub
                     </div>
                     <div className="text-sm font-semibold text-white mt-0.5">
-                      24/7 Quick Response &amp; Site Audits
+                      48–72 Hr Workforce &amp; Labour Mobilization
                     </div>
                   </div>
                   <div className="w-10 h-10 rounded-lg bg-orange-500 text-white flex items-center justify-center shrink-0 shadow-lg shadow-orange-500/30">
@@ -160,20 +160,20 @@ export default function HomePage() {
       <div className="bg-navy-900 text-white/90 py-3 overflow-hidden border-b border-white/10">
         <div className="animate-marquee flex items-center gap-10 text-xs font-semibold tracking-wider uppercase whitespace-nowrap">
           {[
-            "PSARA Licensed Security",
-            "Skilled & Unskilled Manpower",
+            "Skilled Technical Manpower",
+            "Industrial & Warehouse Labour",
+            "Corporate Office Support",
             "Integrated Facility Management",
             "Mechanized Housekeeping",
             "GNM & GDA Nursing Bureau",
             "100% EPF & ESIC Compliance",
-            "Ex-Servicemen Supervision",
-            "24/7 Night Patrolling",
-            "PSARA Licensed Security",
-            "Skilled & Unskilled Manpower",
+            "48-Hr Rapid Mobilization",
+            "Skilled Technical Manpower",
+            "Industrial & Warehouse Labour",
+            "Corporate Office Support",
             "Integrated Facility Management",
             "Mechanized Housekeeping",
             "GNM & GDA Nursing Bureau",
-            "100% EPF & ESIC Compliance",
           ].map((item, i) => (
             <span key={i} className="inline-flex items-center gap-3">
               <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
@@ -206,17 +206,17 @@ export default function HomePage() {
               About SMS Solution
             </div>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
-              Your Single-Window Partner for Workforce, Security &amp; Facility Operations
+              Your Single-Window Partner for Skilled Manpower, Labour &amp; Facility Operations
             </h2>
             <p className="text-slate-600 leading-relaxed">
               Founded to eliminate the friction of managing multiple contractors,{" "}
-              <strong className="text-navy-900">SMS Solution</strong> combines military-grade security discipline with modern facility engineering and compliant HR outsourcing.
+              <strong className="text-navy-900">Skilled Manpower Solution</strong> combines trade-tested technical staffing, dependable warehouse &amp; factory labour, and compliant HR outsourcing.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
               {[
                 {
-                  title: "Ex-Servicemen Field Officers",
-                  desc: "Regular site inspections, parade drills, and 24/7 escalation support.",
+                  title: "Dedicated Field Coordinators",
+                  desc: "Regular site visits, attendance tracking, and shift-handover supervision.",
                 },
                 {
                   title: "Zero Statutory Risk",
@@ -408,10 +408,10 @@ export default function HomePage() {
               Connect With Us
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
-              Let&apos;s Discuss Your Manpower &amp; Security Requirements
+              Let&apos;s Discuss Your Manpower &amp; Labour Requirements
             </h2>
             <p className="text-slate-600 leading-relaxed text-sm sm:text-base">
-              Whether you need 5 corporate guards in Noida Sector 62 or 150+ industrial operators and facility staff across NCR, our operations team prepares a tailored deployment plan within 24 hours.
+              Whether you need 5 office support staff in Delhi or 150+ industrial operators, warehouse loaders, and facility technicians across NCR, our operations team prepares a tailored deployment plan within 24 hours.
             </p>
 
             <div className="space-y-4 pt-2">

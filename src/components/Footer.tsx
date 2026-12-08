@@ -22,11 +22,11 @@ export function Footer() {
               </div>
             </div>
             <p className="text-sm leading-relaxed text-slate-400">
-              {COMPANY.fullName} delivers PSARA-compliant security personnel, skilled &amp; industrial manpower, housekeeping, nursing bureau, and integrated facility management across Noida, Delhi NCR, and Pan-India.
+              {COMPANY.fullName} delivers skilled technicians, industrial &amp; warehouse labour, corporate office support, housekeeping, nursing bureau, and integrated facility management across Delhi NCR and Pan-India.
             </p>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-orange-400">
               <ShieldCheck className="w-4 h-4" />
-              100% EPF, ESIC &amp; PSARA Compliant
+              100% EPF, ESIC &amp; CLRA Compliant
             </div>
           </div>
 

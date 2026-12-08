@@ -6,20 +6,18 @@ import { WhatsAppWidget } from "@/components/WhatsAppWidget";
 
 export const metadata: Metadata = {
   title: {
-    default: "SMS Solution — Manpower Supply & Security Services in Noida | Delhi NCR",
-    template: "%s | SMS Solution",
+    default: "Skilled Manpower Solution — Manpower, Labour & Facility Services in Delhi NCR",
+    template: "%s | Skilled Manpower Solution",
   },
   description:
-    "Looking for reliable manpower supply and security services in Noida and Delhi NCR? SMS Solution (Skilled Manpower and Security Solution) provides skilled and unskilled manpower, trained security guards, housekeeping staff, nursing personnel, facility management, and industrial staffing solutions.",
+    "Skilled Manpower Solution provides skilled technicians, industrial & warehouse labour, corporate office support staff, housekeeping, nursing bureau, and facility management across Delhi, Burari, Noida, Delhi NCR & Pan-India.",
   keywords: [
-    "Manpower supply company in Noida",
-    "Security agency in Noida",
-    "Security guard services in Delhi NCR",
-    "Manpower consultancy in Greater Noida",
-    "Housekeeping services in Noida",
-    "Nursing bureau in Noida",
-    "Industrial manpower supplier",
-    "Corporate manpower services",
+    "Skilled Manpower Solution",
+    "Manpower supply company in Delhi NCR",
+    "Industrial labour supplier in Delhi",
+    "Warehouse labour supply Noida",
+    "Housekeeping services in Delhi NCR",
+    "Nursing bureau in Delhi",
     "Facility management company",
     "Contractual manpower services",
   ],

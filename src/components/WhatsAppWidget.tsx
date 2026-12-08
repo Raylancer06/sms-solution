@@ -6,16 +6,16 @@ import { MessageCircle, X, Send, ShieldCheck } from "lucide-react";
 import { COMPANY } from "@/data/siteData";
 
 const QUICK_TOPICS = [
-  "Need Security Guards",
-  "Industrial / Office Manpower",
-  "Housekeeping & Facility Care",
+  "Skilled & Technical Manpower",
+  "Industrial & Warehouse Labour",
+  "Office Support & Housekeeping",
   "Nursing / Home Patient Care",
 ];
 
 export function WhatsAppWidget() {
   const [open, setOpen] = useState(false);
   const [message, setMessage] = useState(
-    "Hello SMS Solution, I would like to discuss manpower/security requirements."
+    "Hello Skilled Manpower Solution, I would like to discuss manpower/labour requirements."
   );
 
   // Strip non-digits for wa.me link (e.g. +91 98100 45678 -> 919810045678)

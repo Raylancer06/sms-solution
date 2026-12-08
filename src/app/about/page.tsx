@@ -7,7 +7,7 @@ import { FadeUp, StaggerGrid, StaggerItem } from "@/components/MotionPrimitives"
 
 export const metadata = {
   title: "About Us",
-  description: "Learn about SMS Solution (Skilled Manpower and Security Solution) — our leadership, training academy, and PSARA-compliant operations across Delhi NCR & Pan-India.",
+  description: "Learn about Skilled Manpower Solution — our leadership, trade-testing process, and compliant manpower & labour operations across Delhi NCR & Pan-India.",
 };
 
 export default function AboutPage() {
@@ -22,10 +22,10 @@ export default function AboutPage() {
               About {COMPANY.name}
             </span>
             <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight">
-              Simplifying Workforce &amp; Security Management Across India
+              Simplifying Workforce &amp; Labour Management Across India
             </h1>
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-              {COMPANY.fullName} ({COMPANY.name}) is a premier security, manpower outsourcing, and integrated facility management partner headquartered in Noida, serving corporate parks, factories, hospitals, and residential townships.
+              {COMPANY.fullName} is a trusted manpower, industrial labour, office staffing, and integrated facility management partner headquartered in Burari, New Delhi, serving factories, warehouses, corporate parks, hospitals, and residential townships.
             </p>
           </FadeUp>
           <FadeUp delay={0.15} className="lg:col-span-5">
@@ -50,7 +50,7 @@ export default function AboutPage() {
             </div>
             <h2 className="font-display text-2xl font-bold text-navy-900">Our Mission</h2>
             <p className="text-slate-600 leading-relaxed text-sm sm:text-base">
-              To empower organizations with disciplined, background-verified, and trade-certified personnel while maintaining 100% statutory compliance (PSARA, EPF, ESIC, CLRA) and ethical worker welfare.
+              To empower organizations with disciplined, background-verified, and trade-certified personnel while maintaining 100% statutory compliance (CLRA, EPF, ESIC, Minimum Wages) and ethical worker welfare.
             </p>
           </FadeUp>
 
@@ -60,7 +60,7 @@ export default function AboutPage() {
             </div>
             <h2 className="font-display text-2xl font-bold">Our Vision</h2>
             <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
-              To be North India&apos;s most trusted single-window partner for security, industrial staffing, healthcare nursing, and smart facility management—recognized for rapid mobilization and zero-defect site audits.
+              To be North India&apos;s most trusted single-window partner for skilled manpower, industrial &amp; warehouse labour, healthcare nursing, and smart facility management—recognized for rapid mobilization and zero-defect site audits.
             </p>
           </FadeUp>
         </div>

@@ -11,7 +11,7 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
     company: "",
     phone: "",
     email: "",
-    service: "Security Guard & Protection Services",
+    service: "Skilled & Technical Manpower Supply",
     headcount: "10–25 Personnel",
     location: "",
     notes: "",
@@ -135,12 +135,12 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
                   onChange={(e) => setFormData({ ...formData, service: e.target.value })}
                   className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-navy-900 bg-white focus:outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20"
                 >
-                  <option>Security Guard &amp; Protection Services</option>
-                  <option>Skilled &amp; Industrial Manpower</option>
+                  <option>Skilled &amp; Technical Manpower Supply</option>
+                  <option>Industrial, Warehouse &amp; General Labour</option>
+                  <option>Corporate &amp; Office Support Staffing</option>
                   <option>Integrated Facility Management (IFM)</option>
                   <option>Corporate Housekeeping &amp; Cleaning</option>
                   <option>Nursing Bureau &amp; Healthcare Staff</option>
-                  <option>Event Security &amp; Bouncers</option>
                 </select>
               </div>
               <div>

@@ -6,7 +6,7 @@ import { FadeUp, StaggerGrid, StaggerItem, DynamicIcon } from "@/components/Moti
 
 export const metadata = {
   title: "Industries We Serve",
-  description: "Tailored security, manpower, housekeeping, and facility management across corporate offices, factories, hospitals, residential societies, malls, schools, hotels, and events.",
+  description: "Tailored skilled manpower, warehouse labour, office support, housekeeping, and facility management across factories, warehouses, corporate offices, hospitals, and residential societies.",
 };
 
 export default function IndustriesPage() {
@@ -20,10 +20,10 @@ export default function IndustriesPage() {
               Sector-Specific Deployment
             </span>
             <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight">
-              Industries We Serve Across Noida, Delhi NCR &amp; India
+              Industries We Serve Across Delhi NCR &amp; India
             </h1>
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-              Every industry carries distinct safety, compliance, and staffing protocols. SMS Solution trains and deploys specialized teams tailored to your sector.
+              Every industry carries distinct skill, safety, and staffing protocols. Skilled Manpower Solution screens and deploys specialized workforce teams tailored to your sector.
             </p>
           </FadeUp>
         </div>
