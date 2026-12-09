@@ -92,13 +92,13 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Links */}
-          <div className="hidden lg:flex items-center gap-6">
+          <div className="hidden lg:flex items-center gap-1">
             <Link
               href="/"
-              className={`py-2 text-sm font-semibold border-b-2 transition-colors ${
+              className={`px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors ${
                 pathname === "/"
-                  ? "text-navy-900 border-orange-500"
-                  : "text-slate-600 border-transparent hover:text-navy-900"
+                  ? "text-orange-600 bg-orange-50"
+                  : "text-navy-900 hover:text-orange-600 hover:bg-slate-50"
               }`}
             >
               Home
@@ -106,13 +106,13 @@ export function Navbar() {
 
             <Link
               href="/about"
-              className={`py-2 text-sm font-semibold border-b-2 transition-colors ${
+              className={`px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors ${
                 pathname === "/about"
-                  ? "text-navy-900 border-orange-500"
-                  : "text-slate-600 border-transparent hover:text-navy-900"
+                  ? "text-orange-600 bg-orange-50"
+                  : "text-navy-900 hover:text-orange-600 hover:bg-slate-50"
               }`}
             >
-              About
+              About Us
             </Link>
 
             {/* Services Dropdown */}
@@ -124,13 +124,13 @@ export function Navbar() {
               <button
                 type="button"
                 onClick={() => setServicesOpen((v) => !v)}
-                className={`inline-flex items-center gap-1 py-2 text-sm font-semibold border-b-2 transition-colors ${
+                className={`inline-flex items-center gap-1 px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors ${
                   pathname.startsWith("/services")
-                    ? "text-navy-900 border-orange-500"
-                    : "text-slate-600 border-transparent hover:text-navy-900"
+                    ? "text-orange-600 bg-orange-50"
+                    : "text-navy-900 hover:text-orange-600 hover:bg-slate-50"
                 }`}
               >
-                Job Divisions
+                Services
                 <ChevronDown
                   className={`w-4 h-4 transition-transform duration-200 ${
                     servicesOpen ? "rotate-180 text-orange-500" : ""
@@ -145,16 +145,16 @@ export function Navbar() {
                     animate={{ opacity: 1, y: 0, scale: 1 }}
                     exit={{ opacity: 0, y: 8, scale: 0.98 }}
                     transition={{ duration: 0.18 }}
-                    className="absolute left-0 top-full pt-3 w-80"
+                    className="absolute left-0 top-full pt-2 w-80"
                   >
-                    <div className="bg-white rounded-xl shadow-2xl shadow-navy-900/15 border border-slate-200 p-2">
+                    <div className="bg-white rounded-xl shadow-xl shadow-navy-900/10 border border-slate-200 p-2">
                       {SERVICE_DIVISIONS.map((srv) => (
                         <Link
                           key={srv.id}
                           href={srv.slug}
-                          className="flex items-start gap-3 p-2.5 rounded-lg hover:bg-stone-50 transition-colors group"
+                          className="flex items-start gap-3 p-2.5 rounded-lg hover:bg-orange-50/70 transition-colors group"
                         >
-                          <div className="w-1.5 h-1.5 rounded-full bg-orange-500 mt-2 shrink-0 group-hover:scale-125 transition-transform" />
+                          <div className="w-2 h-2 rounded-full bg-orange-500 mt-2 shrink-0 group-hover:scale-125 transition-transform" />
                           <div>
                             <div className="text-sm font-semibold text-navy-900 group-hover:text-orange-600">
                               {srv.shortTitle}
@@ -173,10 +173,10 @@ export function Navbar() {
 
             <Link
               href="/industries"
-              className={`py-2 text-sm font-semibold border-b-2 transition-colors ${
+              className={`px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors ${
                 pathname === "/industries"
-                  ? "text-navy-900 border-orange-500"
-                  : "text-slate-600 border-transparent hover:text-navy-900"
+                  ? "text-orange-600 bg-orange-50"
+                  : "text-navy-900 hover:text-orange-600 hover:bg-slate-50"
               }`}
             >
               Industries
@@ -184,21 +184,21 @@ export function Navbar() {
 
             <Link
               href="/careers"
-              className={`py-2 text-sm font-semibold border-b-2 transition-colors ${
+              className={`px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors ${
                 pathname === "/careers"
-                  ? "text-navy-900 border-orange-500"
-                  : "text-slate-600 border-transparent hover:text-navy-900"
+                  ? "text-orange-600 bg-orange-50"
+                  : "text-navy-900 hover:text-orange-600 hover:bg-slate-50"
               }`}
             >
-              Job Openings
+              Careers
             </Link>
 
             <Link
               href="/contact"
-              className={`py-2 text-sm font-semibold border-b-2 transition-colors ${
+              className={`px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors ${
                 pathname === "/contact"
-                  ? "text-navy-900 border-orange-500"
-                  : "text-slate-600 border-transparent hover:text-navy-900"
+                  ? "text-orange-600 bg-orange-50"
+                  : "text-navy-900 hover:text-orange-600 hover:bg-slate-50"
               }`}
             >
               Contact
