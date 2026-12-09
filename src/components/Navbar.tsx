@@ -42,8 +42,8 @@ export function Navbar() {
           <div className="flex items-center gap-4 truncate">
             <span className="inline-flex items-center gap-1.5 text-orange-400 font-medium">
               <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
-              <span className="hidden sm:inline">CLRA, EPF &amp; ESIC Compliant</span>
-              <span className="sm:hidden">Statutory Compliant</span>
+              <span className="hidden sm:inline">Apply Today &amp; Get 100% Job Placement</span>
+              <span className="sm:hidden">100% Job Placement</span>
             </span>
             <span className="hidden md:inline-flex items-center gap-1.5 text-slate-300">
               <MapPin className="w-3.5 h-3.5 text-orange-500" />
@@ -208,10 +208,10 @@ export function Navbar() {
           {/* Right CTA + Mobile Menu Button */}
           <div className="flex items-center gap-3">
             <Link
-              href="/contact"
+              href="/careers"
               className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold shadow-md shadow-orange-500/20 hover:shadow-lg hover:shadow-orange-500/30 transition-all duration-200 hover:-translate-y-0.5"
             >
-              Get Free Quote
+              Apply for 100% Job
               <ArrowRight className="w-4 h-4" />
             </Link>
 

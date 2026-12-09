@@ -14,6 +14,8 @@ import {
   Award,
   Users,
   Zap,
+  Briefcase,
+  BadgeCheck,
 } from "lucide-react";
 import {
   COMPANY,
@@ -21,6 +23,8 @@ import {
   INDUSTRIES,
   WORKFLOW_STEPS,
   COMPLIANCE_PILLARS,
+  OPEN_POSITIONS,
+  WORKER_PLACEMENT_STEPS,
 } from "@/data/siteData";
 import {
   FadeUp,
@@ -35,7 +39,7 @@ import { QuoteForm } from "@/components/QuoteForm";
 export default function HomePage() {
   return (
     <div>
-      {/* 1. HERO SECTION */}
+      {/* 1. HERO SECTION (LABOUR & SKILLED JOBS FIRST) */}
       <section className="bg-navy-grid text-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -46,34 +50,36 @@ export default function HomePage() {
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
               className="lg:col-span-7 space-y-6"
             >
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/15 border border-orange-500/35 text-orange-400 text-xs font-semibold tracking-wide">
-                <ShieldCheck className="w-4 h-4 shrink-0" />
-                CLRA &amp; EPF/ESIC Compliant &bull; Delhi NCR &amp; Pan-India
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/20 border border-orange-500/40 text-orange-300 text-xs font-semibold tracking-wide">
+                <BadgeCheck className="w-4 h-4 text-orange-400 shrink-0" />
+                Get 100% Job When You Apply &bull; Free Registration &bull; Delhi NCR
               </div>
 
               <h1 className="font-display text-4xl sm:text-5xl lg:text-[54px] font-bold leading-[1.12] tracking-tight">
-                Skilled Manpower.{" "}
-                <span className="text-orange-400">Reliable Labour.</span>{" "}
-                Complete Facility Care.
+                Skilled &amp; Labour Jobs.{" "}
+                <span className="text-orange-400">Apply Today.</span>{" "}
+                Get 100% Job Placement.
               </h1>
 
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
-                <strong className="text-white">{COMPANY.name}</strong> deploys trade-tested technicians, industrial &amp; warehouse labour, office support staff, mechanized housekeeping, and qualified nursing personnel across Delhi, Noida, Delhi NCR, and India.
+                Looking for electrician, welder, fitter, machine operator, warehouse packer, loader, or factory helper work?{" "}
+                <strong className="text-white">{COMPANY.name}</strong> guarantees{" "}
+                <strong className="text-orange-400">100% job placement support</strong> for verified applicants with timely salary, PF/ESIC, and 48-hour joining across Delhi NCR &amp; India.
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <Link
-                  href="#quote"
+                  href="/careers"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-semibold text-sm shadow-lg shadow-orange-500/30 hover:shadow-orange-500/40 transition-all duration-200 hover:-translate-y-0.5"
                 >
-                  Request Free Quotation
+                  Apply Now — Get 100% Job
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
-                  href="#services"
+                  href="#quote"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm backdrop-blur transition-colors"
                 >
-                  Explore 6 Service Divisions
+                  Hire Skilled Labour / Staff
                 </Link>
               </div>
 
@@ -81,15 +87,15 @@ export default function HomePage() {
               <div className="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-slate-300">
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-orange-400" />
-                  48–72 Hr Rapid Mobilization
+                  100% Job Placement Guarantee
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-orange-400" />
-                  Aadhaar &amp; Police Verified Staff
+                  Zero Registration Fee
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-orange-400" />
-                  24/7 Operations Control Room
+                  48-Hr Fast Joining + PF/ESIC
                 </span>
               </div>
             </motion.div>
@@ -103,8 +109,8 @@ export default function HomePage() {
             >
               <div className="relative h-[340px] sm:h-[430px] rounded-2xl overflow-hidden border border-white/15 shadow-2xl shadow-black/40 group">
                 <Image
-                  src="/images/hero-manpower-labour.jpg"
-                  alt="Skilled Manpower Solution technicians, office coordinators, and facility workforce"
+                  src="/images/hero-skilled-labour.jpg"
+                  alt="Skilled Indian technicians, welders, and warehouse labour workforce"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   priority
@@ -120,10 +126,10 @@ export default function HomePage() {
                 >
                   <div>
                     <div className="text-xs font-bold uppercase tracking-wider text-orange-400">
-                      Delhi NCR &amp; Pan-India Hub
+                      100% Job Placement Desk
                     </div>
                     <div className="text-sm font-semibold text-white mt-0.5">
-                      48–72 Hr Workforce &amp; Labour Mobilization
+                      Apply Today &amp; Join Within 48 Hours
                     </div>
                   </div>
                   <div className="w-10 h-10 rounded-lg bg-orange-500 text-white flex items-center justify-center shrink-0 shadow-lg shadow-orange-500/30">
@@ -156,24 +162,22 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CONTINUOUS COMPLIANCE & SECTOR MARQUEE */}
+      {/* CONTINUOUS JOB PLACEMENT MARQUEE */}
       <div className="bg-navy-900 text-white/90 py-3 overflow-hidden border-b border-white/10">
         <div className="animate-marquee flex items-center gap-10 text-xs font-semibold tracking-wider uppercase whitespace-nowrap">
           {[
-            "Skilled Technical Manpower",
-            "Industrial & Warehouse Labour",
-            "Corporate Office Support",
-            "Integrated Facility Management",
-            "Mechanized Housekeeping",
-            "GNM & GDA Nursing Bureau",
-            "100% EPF & ESIC Compliance",
-            "48-Hr Rapid Mobilization",
-            "Skilled Technical Manpower",
-            "Industrial & Warehouse Labour",
-            "Corporate Office Support",
-            "Integrated Facility Management",
-            "Mechanized Housekeeping",
-            "GNM & GDA Nursing Bureau",
+            "Get 100% Job If You Apply",
+            "Skilled Electrician, Welder & Fitter Jobs",
+            "Factory & Warehouse Labour Openings",
+            "Free Candidate Registration",
+            "48-Hr Fast Joining in Delhi NCR",
+            "100% EPF & ESIC Benefits",
+            "CNC & Machine Operator Roles",
+            "Get 100% Job If You Apply",
+            "Skilled Electrician, Welder & Fitter Jobs",
+            "Factory & Warehouse Labour Openings",
+            "Free Candidate Registration",
+            "48-Hr Fast Joining in Delhi NCR",
           ].map((item, i) => (
             <span key={i} className="inline-flex items-center gap-3">
               <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
@@ -183,89 +187,165 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* 3. WHO WE ARE */}
+      {/* 3. LIVE SKILLED & LABOUR JOB OPENINGS (100% PLACEMENT) */}
+      <section className="py-16 lg:py-24 bg-slate-50 bg-light-dots border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <FadeUp className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+            <div className="space-y-2 max-w-2xl">
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-orange-600">
+                <Briefcase className="w-4 h-4" />
+                Immediate Hiring &bull; 100% Job Placement
+              </span>
+              <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy-900">
+                Active Skilled &amp; Labour Job Openings
+              </h2>
+              <p className="text-slate-600 text-sm sm:text-base">
+                Apply for any role below and get 100% job placement assistance with verified factories, warehouses, and corporate sites.
+              </p>
+            </div>
+            <Link
+              href="/careers"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-orange-500 text-white text-sm font-semibold transition-colors shrink-0"
+            >
+              Register Free &amp; Apply
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </FadeUp>
+
+          <StaggerGrid className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {OPEN_POSITIONS.map((job) => (
+              <StaggerItem
+                key={job.id}
+                className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-xl hover:border-orange-400 transition-all duration-300 flex flex-col justify-between space-y-5"
+              >
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">
+                      <BadgeCheck className="w-3.5 h-3.5" />
+                      {job.badge}
+                    </span>
+                    <span className="text-[11px] font-semibold text-orange-600">
+                      Immediate Joining
+                    </span>
+                  </div>
+                  <h3 className="font-display text-lg font-bold text-navy-900 leading-snug">
+                    {job.title}
+                  </h3>
+                  <div className="space-y-1.5 text-xs text-slate-600">
+                    <div className="flex items-center gap-1.5">
+                      <MapPin className="w-3.5 h-3.5 text-orange-500 shrink-0" />
+                      {job.location}
+                    </div>
+                    <div className="flex items-center gap-1.5">
+                      <Clock className="w-3.5 h-3.5 text-orange-500 shrink-0" />
+                      {job.experience}
+                    </div>
+                  </div>
+                </div>
+
+                <div className="pt-4 border-t border-slate-100 space-y-3">
+                  <div className="text-xs font-bold text-navy-900">{job.salary}</div>
+                  <Link
+                    href={`/careers?role=${encodeURIComponent(job.title)}`}
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs font-semibold transition-colors"
+                  >
+                    Apply &amp; Get 100% Job
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+              </StaggerItem>
+            ))}
+          </StaggerGrid>
+        </div>
+      </section>
+
+      {/* 4. HOW WORKERS GET 100% JOB PLACEMENT (3-STEP BANNER) */}
       <section className="py-16 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <FadeUp className="lg:col-span-6">
+          <FadeUp className="lg:col-span-5">
             <div className="relative h-80 sm:h-[420px] rounded-2xl overflow-hidden border border-slate-200 shadow-xl">
               <Image
-                src="/images/about-briefing.jpg"
-                alt="SMS Solution operations manager briefing security and facility staff"
+                src="/images/job-placement-desk.jpg"
+                alt="Skilled worker receiving confirmed job joining letter at placement desk"
                 fill
                 className="object-cover"
               />
-              <div className="absolute top-4 left-4 px-3.5 py-1.5 rounded-lg bg-navy-900/90 backdrop-blur text-white text-xs font-semibold border border-white/10">
-                Training &amp; Operations Briefing
+              <div className="absolute bottom-4 left-4 right-4 px-4 py-3 rounded-xl bg-navy-900/90 backdrop-blur text-white border border-white/10">
+                <div className="text-xs font-bold text-orange-400 uppercase">
+                  Zero Registration Fee
+                </div>
+                <div className="text-sm font-semibold">
+                  100% Job Placement for Verified Applicants
+                </div>
               </div>
             </div>
           </FadeUp>
 
-          <FadeUp delay={0.12} className="lg:col-span-6 space-y-6">
+          <FadeUp delay={0.12} className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-orange-600">
               <Award className="w-4 h-4" />
-              About SMS Solution
+              For Skilled Workers &amp; Labour Job Seekers
             </div>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
-              Your Single-Window Partner for Skilled Manpower, Labour &amp; Facility Operations
+              Apply Once &amp; Get 100% Job Placement in 3 Simple Steps
             </h2>
             <p className="text-slate-600 leading-relaxed">
-              Founded to eliminate the friction of managing multiple contractors,{" "}
-              <strong className="text-navy-900">Skilled Manpower Solution</strong> combines trade-tested technical staffing, dependable warehouse &amp; factory labour, and compliant HR outsourcing.
+              At <strong className="text-navy-900">{COMPANY.name}</strong>, every verified skilled technician, machine operator, warehouse helper, and general labour applicant gets direct placement with confirmed monthly salary and statutory PF/ESIC protection.
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-              {[
-                {
-                  title: "Dedicated Field Coordinators",
-                  desc: "Regular site visits, attendance tracking, and shift-handover supervision.",
-                },
-                {
-                  title: "Zero Statutory Risk",
-                  desc: "Transparent monthly EPF, ESIC, GST, and minimum-wage payroll.",
-                },
-                {
-                  title: "Trade-Tested Manpower",
-                  desc: "Practical skill screening for electricians, HVAC, and operators.",
-                },
-                {
-                  title: "Instant Replacement Guarantee",
-                  desc: "Dedicated reserve pool ensures zero unstaffed shifts.",
-                },
-              ].map((feat) => (
-                <div key={feat.title} className="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
-                  <div className="font-display font-bold text-navy-900 text-sm mb-1 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-orange-500" />
-                    {feat.title}
+
+            <div className="space-y-4 pt-2">
+              {WORKER_PLACEMENT_STEPS.map((s) => (
+                <div
+                  key={s.step}
+                  className="flex items-start gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200/80"
+                >
+                  <span className="font-mono text-lg font-extrabold text-orange-500 shrink-0">
+                    {s.step}
+                  </span>
+                  <div>
+                    <div className="font-display font-bold text-navy-900 text-sm sm:text-base">
+                      {s.title}
+                    </div>
+                    <p className="text-xs sm:text-sm text-slate-600 mt-0.5 leading-relaxed">
+                      {s.description}
+                    </p>
                   </div>
-                  <p className="text-xs text-slate-600 leading-relaxed">{feat.desc}</p>
                 </div>
               ))}
             </div>
-            <div className="pt-2">
+
+            <div className="pt-2 flex flex-wrap gap-4">
+              <Link
+                href="/careers"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold shadow-md shadow-orange-500/20"
+              >
+                Start Free Job Registration
+                <ArrowRight className="w-4 h-4" />
+              </Link>
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 text-sm font-bold text-navy-900 hover:text-orange-600 transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-slate-300 text-navy-900 hover:bg-slate-50 text-sm font-semibold"
               >
-                Learn more about our leadership &amp; training academy
-                <ArrowRight className="w-4 h-4 text-orange-500" />
+                About Our Placement Center
               </Link>
             </div>
           </FadeUp>
         </div>
       </section>
 
-      {/* 4. SIX INTEGRATED SERVICE DIVISIONS (INTERACTIVE TABS) */}
+      {/* 5. SIX INTEGRATED WORKFORCE & JOB DIVISIONS */}
       <section id="services" className="py-16 lg:py-24 bg-slate-50 bg-light-dots border-y border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeUp className="text-center max-w-2xl mx-auto mb-12 space-y-3">
             <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-orange-600">
               <Users className="w-4 h-4" />
-              Core Capabilities
+              Job Categories &amp; Workforce Divisions
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy-900">
-              Six Integrated Workforce &amp; Facility Divisions
+              Six Specialized Manpower &amp; Job Divisions
             </h2>
             <p className="text-slate-600 text-sm sm:text-base">
-              Select a division below to inspect deployed roles, compliance standards, and sector suitability.
+              Whether you are applying for a job or hiring a reliable team, explore our 6 core divisions below.
             </p>
           </FadeUp>
 
@@ -273,16 +353,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. TAILORED WORKFORCE ACROSS 8 CORE SECTORS */}
+      {/* 6. TAILORED WORKFORCE ACROSS 8 CORE SECTORS */}
       <section className="py-16 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeUp className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
             <div className="space-y-2 max-w-2xl">
               <span className="text-xs font-bold uppercase tracking-wider text-orange-600">
-                Industry Expertise
+                Where Our Workers Get Placed
               </span>
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy-900">
-                Tailored Workforce Across 8 Core Sectors
+                8 Core Industries Hiring Through Us
               </h2>
             </div>
             <Link
@@ -327,18 +407,18 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. 6-STEP RECRUITMENT & DEPLOYMENT WORKFLOW */}
+      {/* 7. 6-STEP ONBOARDING & DEPLOYMENT WORKFLOW */}
       <section className="py-16 lg:py-24 bg-navy-grid text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeUp className="text-center max-w-2xl mx-auto mb-14 space-y-3">
             <span className="text-xs font-bold uppercase tracking-wider text-orange-400">
-              How We Mobilize
+              End-to-End Process
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold">
-              6-Step Recruitment &amp; Deployment Workflow
+              6-Step Screening &amp; 100% Placement Workflow
             </h2>
             <p className="text-slate-300 text-sm sm:text-base">
-              Every guard, technician, and caretaker undergoes strict multi-stage screening before stepping onto your premises.
+              Fast, transparent onboarding for skilled &amp; labour candidates—and zero compliance risk for hiring companies.
             </p>
           </FadeUp>
 
@@ -366,15 +446,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. COMPLIANCE & STATUTORY STANDARDS */}
+      {/* 8. COMPLIANCE & WORKER ASSURANCE */}
       <section className="py-16 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeUp className="text-center max-w-2xl mx-auto mb-10 space-y-2">
             <span className="text-xs font-bold uppercase tracking-wider text-orange-600">
-              Statutory Assurance
+              Worker &amp; Employer Protection
             </span>
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-navy-900">
-              100% Compliant. Zero Principal Employer Liability.
+              100% Job Assurance &amp; Statutory Compliance
             </h2>
           </FadeUp>
 
@@ -400,34 +480,38 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 8. QUOTATION & DEPLOYMENT DESK */}
+      {/* 9. EMPLOYER QUOTATION & WORKER HELP DESK */}
       <section id="quote" className="py-16 lg:py-24 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <FadeUp className="lg:col-span-5 space-y-6">
             <span className="text-xs font-bold uppercase tracking-wider text-orange-600">
-              Connect With Us
+              For Companies &amp; Job Seekers
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
-              Let&apos;s Discuss Your Manpower &amp; Labour Requirements
+              Hire Skilled Labour or Apply for 100% Job Placement
             </h2>
             <p className="text-slate-600 leading-relaxed text-sm sm:text-base">
-              Whether you need 5 office support staff in Delhi or 150+ industrial operators, warehouse loaders, and facility technicians across NCR, our operations team prepares a tailored deployment plan within 24 hours.
+              Companies looking for 5 to 200+ skilled technicians, warehouse loaders, or factory helpers can request a proposal below. Workers looking for a job can{" "}
+              <Link href="/careers" className="font-bold text-orange-600 underline">
+                apply directly on our Careers page
+              </Link>{" "}
+              or call/WhatsApp our Burari, Delhi desk.
             </p>
 
             <div className="space-y-4 pt-2">
               <div className="flex items-start gap-3.5 p-4 rounded-xl bg-white border border-slate-200">
                 <MapPin className="w-5 h-5 text-orange-500 mt-0.5 shrink-0" />
                 <div>
-                  <div className="text-xs font-bold uppercase text-slate-400">Head Office</div>
+                  <div className="text-xs font-bold uppercase text-slate-400">Placement &amp; Head Office</div>
                   <div className="text-sm font-semibold text-navy-900">{COMPANY.address}</div>
                 </div>
               </div>
               <div className="flex items-start gap-3.5 p-4 rounded-xl bg-white border border-slate-200">
                 <Phone className="w-5 h-5 text-orange-500 mt-0.5 shrink-0" />
                 <div>
-                  <div className="text-xs font-bold uppercase text-slate-400">24/7 Deployment Desk</div>
+                  <div className="text-xs font-bold uppercase text-slate-400">24/7 Helpline &amp; WhatsApp</div>
                   <div className="text-sm font-mono font-semibold text-navy-900">
-                    {COMPANY.phone} / {COMPANY.mobile}
+                    {COMPANY.phone}
                   </div>
                 </div>
               </div>

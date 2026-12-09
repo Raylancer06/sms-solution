@@ -27,15 +27,15 @@ export default function CareersPage() {
       <section className="bg-navy-grid text-white py-16 lg:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <FadeUp className="max-w-3xl space-y-4">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/15 border border-orange-500/30 text-orange-400 text-xs font-semibold">
-              <Briefcase className="w-4 h-4" />
-              Join {COMPANY.name}
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/20 border border-orange-500/40 text-orange-300 text-xs font-semibold">
+              <Briefcase className="w-4 h-4 text-orange-400" />
+              100% Job Placement Guarantee &bull; Free Registration
             </span>
             <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight">
-              Careers &amp; Candidate Registration
+              Apply for Skilled &amp; Labour Jobs — Get 100% Job Placement
             </h1>
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-              We offer timely bank-credited salaries, 100% EPF &amp; ESIC benefits, free induction training, and growth opportunities across Delhi NCR and Pan-India.
+              Register free today with {COMPANY.name}. Verified skilled workers and labour applicants get 100% job placement within 48 hours with timely bank-credited salaries, EPF &amp; ESIC benefits across Delhi NCR.
             </p>
           </FadeUp>
         </div>
