@@ -52,25 +52,25 @@ export default function HomePage() {
             >
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/20 border border-orange-500/40 text-orange-300 text-xs font-semibold tracking-wide">
                 <BadgeCheck className="w-4 h-4 text-orange-400 shrink-0" />
-                Get 100% Job When You Apply &bull; Free Registration &bull; Delhi NCR
+                Get 100% Job When You Apply &bull; Haryana &amp; Delhi NCR
               </div>
 
               <h1 className="font-display text-4xl sm:text-5xl lg:text-[54px] font-bold leading-[1.12] tracking-tight">
-                Skilled &amp; Labour Jobs.{" "}
+                Skilled, Labour &amp; Security Jobs.{" "}
                 <span className="text-orange-400">Apply Today.</span>{" "}
-                Get 100% Job Placement.
+                Get 100% Placed.
               </h1>
 
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
-                Looking for electrician, welder, fitter, machine operator, warehouse packer, loader, or factory helper work?{" "}
-                <strong className="text-white">{COMPANY.name}</strong> guarantees{" "}
-                <strong className="text-orange-400">100% job placement support</strong> for verified applicants with timely salary, PF/ESIC, and 48-hour joining across Delhi NCR &amp; India.
+                Looking for electrician, welder, fitter, machine operator, warehouse packer, helper, or security guard work?{" "}
+                <strong className="text-white">{COMPANY.name}</strong> provides{" "}
+                <strong className="text-orange-400">100% job placement support</strong> for verified applicants with timely salary, PF/ESIC, and 48-hour joining across Haryana &amp; Delhi NCR.
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <Link
                   href="/careers"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-semibold text-sm shadow-lg shadow-orange-500/30 hover:shadow-orange-500/40 transition-all duration-200 hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-semibold text-sm shadow-lg shadow-orange-500/30 hover:shadow-orange-500/40 transition-all duration-200"
                 >
                   Apply Now — Get 100% Job
                   <ArrowRight className="w-4 h-4" />
@@ -79,19 +79,19 @@ export default function HomePage() {
                   href="#quote"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm backdrop-blur transition-colors"
                 >
-                  Hire Skilled Labour / Staff
+                  Hire Manpower / Security
                 </Link>
               </div>
 
               {/* Trust Strip */}
-              <div className="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-slate-300">
+              <div className="pt-4 border-t border-white/10 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-slate-300">
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-orange-400" />
                   100% Job Placement Guarantee
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-orange-400" />
-                  Zero Registration Fee
+                  Haryana &amp; Delhi NCR Sites
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-orange-400" />
@@ -167,17 +167,17 @@ export default function HomePage() {
         <div className="animate-marquee flex items-center gap-10 text-xs font-semibold tracking-wider uppercase whitespace-nowrap">
           {[
             "Get 100% Job If You Apply",
+            "Haryana & Delhi NCR Placements",
             "Skilled Electrician, Welder & Fitter Jobs",
-            "Factory & Warehouse Labour Openings",
-            "Free Candidate Registration",
-            "48-Hr Fast Joining in Delhi NCR",
+            "Security Guard & Supervisor Openings",
+            "Factory & Warehouse Labour Jobs",
+            "48-Hr Fast Joining",
             "100% EPF & ESIC Benefits",
-            "CNC & Machine Operator Roles",
             "Get 100% Job If You Apply",
+            "Haryana & Delhi NCR Placements",
             "Skilled Electrician, Welder & Fitter Jobs",
-            "Factory & Warehouse Labour Openings",
-            "Free Candidate Registration",
-            "48-Hr Fast Joining in Delhi NCR",
+            "Security Guard & Supervisor Openings",
+            "Factory & Warehouse Labour Jobs",
           ].map((item, i) => (
             <span key={i} className="inline-flex items-center gap-3">
               <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
@@ -197,17 +197,17 @@ export default function HomePage() {
                 Immediate Hiring &bull; 100% Job Placement
               </span>
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy-900">
-                Active Skilled &amp; Labour Job Openings
+                Active Skilled, Labour &amp; Security Job Openings
               </h2>
               <p className="text-slate-600 text-sm sm:text-base">
-                Apply for any role below and get 100% job placement assistance with verified factories, warehouses, and corporate sites.
+                Apply for any role below and get 100% job placement assistance across Haryana (Gurugram, Manesar, Faridabad, Sonipat) &amp; Delhi NCR.
               </p>
             </div>
             <Link
               href="/careers"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-orange-500 text-white text-sm font-semibold transition-colors shrink-0"
             >
-              Register Free &amp; Apply
+              Register &amp; Apply Now
               <ArrowRight className="w-4 h-4" />
             </Link>
           </FadeUp>
@@ -272,7 +272,7 @@ export default function HomePage() {
               />
               <div className="absolute bottom-4 left-4 right-4 px-4 py-3 rounded-xl bg-navy-900/90 backdrop-blur text-white border border-white/10">
                 <div className="text-xs font-bold text-orange-400 uppercase">
-                  Zero Registration Fee
+                  Haryana &amp; Delhi NCR Desk
                 </div>
                 <div className="text-sm font-semibold">
                   100% Job Placement for Verified Applicants
@@ -319,7 +319,7 @@ export default function HomePage() {
                 href="/careers"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold shadow-md shadow-orange-500/20"
               >
-                Start Free Job Registration
+                Start Job Registration
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
@@ -511,7 +511,7 @@ export default function HomePage() {
                 <div>
                   <div className="text-xs font-bold uppercase text-slate-400">24/7 Helpline &amp; WhatsApp</div>
                   <div className="text-sm font-mono font-semibold text-navy-900">
-                    {COMPANY.phone}
+                    {COMPANY.phone} / {COMPANY.secondaryPhone}
                   </div>
                 </div>
               </div>

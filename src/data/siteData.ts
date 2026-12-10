@@ -22,42 +22,43 @@ export interface IndustrySector {
 }
 
 export const COMPANY = {
-  name: "Skilled Manpower Solution",
-  fullName: "Skilled Manpower Solution",
-  tagline: "100% Job Placement for Skilled & Labour Workforce | Reliable Staffing Partner",
-  phone: "+91 81781 80027",
-  mobile: "+91 81781 80027",
+  name: "Skilled Manpower and Security Solution",
+  fullName: "Skilled Manpower and Security Solution",
+  tagline: "100% Job Placement for Skilled, Labour & Security Workforce | Haryana & Delhi NCR",
+  phone: "+91 81686 99306",
+  secondaryPhone: "+91 99102 20365",
+  mobile: "+91 81686 99306",
   email: "Priyadarshi2287@gmail.com",
   address: "H No 207, A Block, Harit Vihar, Sant Nagar, Burari, New Delhi 110084",
-  coverage: "Delhi, Burari, Noida, Greater Noida, Gurugram, Ghaziabad, Faridabad & Pan-India",
+  coverage: "Haryana (Gurugram, Faridabad, Manesar, Sonipat, Panipat, Bahadurgarh) & Delhi NCR (Delhi, Noida, Greater Noida, Ghaziabad)",
   hours: "24/7 Placement & Deployment Desk | Office: Mon–Sat, 9:00 AM – 7:00 PM",
 };
 
 export const HERO_STATS = [
   { value: 100, suffix: "%", label: "Job Placement When You Apply" },
-  { value: 2500, suffix: "+", label: "Skilled & Labour Workers Placed" },
-  { value: 180, suffix: "+", label: "Active Hiring Factories & Companies" },
+  { value: 2500, suffix: "+", label: "Skilled, Labour & Security Staff Placed" },
+  { value: 180, suffix: "+", label: "Active Companies in Haryana & NCR" },
   { value: 48, suffix: " Hr", label: "Fast Joining & Deployment" },
 ];
 
 export const WORKER_PLACEMENT_STEPS = [
   {
     step: "01",
-    title: "Apply Free Online or Visit Desk",
+    title: "Apply Online or Visit Placement Desk",
     description:
-      "Submit your name, mobile number, and trade/job preference in 60 seconds—zero registration fees or hidden charges.",
+      "Submit your name, mobile number, and job preference (Skilled Trade, Labour, Security, or Office) in 60 seconds.",
   },
   {
     step: "02",
-    title: "Quick Document & Skill Check",
+    title: "Document Verification & Skill Check",
     description:
-      "Bring your Aadhaar and bank details for fast verification and a brief practical check for skilled or helper roles.",
+      "Complete Aadhaar KYC, bank verification, and a brief practical or physical screening for your chosen role.",
   },
   {
     step: "03",
     title: "Get 100% Job Placement in 48 Hrs",
     description:
-      "Receive your confirmed joining letter with timely salary, EPF/ESIC benefits, and direct deployment at a verified company.",
+      "Receive your confirmed joining letter with timely salary, EPF/ESIC benefits, and direct deployment in Haryana or Delhi NCR.",
   },
 ];
 
@@ -69,12 +70,12 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
     shortTitle: "Skilled Manpower",
     tagline: "100% Job Placement for Technicians, Operators & Tradespeople",
     description:
-      "Direct placement and workforce supply for ITI-certified electricians, fitters, welders, CNC/machine operators, and site supervisors across top factories and engineering plants in Delhi NCR.",
+      "Direct placement and workforce supply for ITI-certified electricians, fitters, welders, CNC/machine operators, and site supervisors across factories and industrial belts in Haryana & Delhi NCR.",
     image: "/images/skilled-trades.jpg",
     iconName: "HardHat",
     highlights: [
       "100% job placement assistance for verified skilled applicants",
-      "Direct factory & engineering plant openings across NCR",
+      "Direct factory & industrial openings in Gurugram, Manesar, Faridabad & Noida",
       "Timely bank-credited salary + EPF, ESIC & overtime",
       "Fast 48–72 hour mobilization for hiring companies",
     ],
@@ -86,7 +87,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
       "Quality Checkers & Line Supervisors",
       "Commercial & Fleet Drivers",
     ],
-    sectors: ["Manufacturing Plants", "Engineering Units", "Automotive & Ancillary", "Commercial Projects"],
+    sectors: ["Haryana Industrial Belts", "Manufacturing Plants", "Automotive & Ancillary", "Commercial Projects"],
     compliance: "100% Verified Jobs • CLRA, EPF & ESIC Compliant",
   },
   {
@@ -96,7 +97,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
     shortTitle: "Labour Supply",
     tagline: "Immediate Openings for Packers, Loaders, Helpers & Construction",
     description:
-      "Get 100% job placement if you apply for warehouse packing, loading/unloading, factory assembly helper, or civil construction labour roles—plus rapid bulk labour supply for businesses.",
+      "Get 100% job placement if you apply for warehouse packing, loading/unloading, factory assembly helper, or civil construction labour roles across Haryana & Delhi NCR hubs.",
     image: "/images/labour-warehouse.jpg",
     iconName: "Users",
     highlights: [
@@ -113,8 +114,35 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
       "Material Handling & Sorting Staff",
       "General Shift Labour Teams",
     ],
-    sectors: ["Warehouses & Logistics", "Factories & Godowns", "E-Commerce Hubs", "Construction Sites"],
+    sectors: ["Warehouses & Logistics", "Manesar & Sonipat Factories", "E-Commerce Hubs", "Construction Sites"],
     compliance: "Minimum Wages, EPF & ESIC Coverage",
+  },
+  {
+    id: "security",
+    slug: "/services/security",
+    title: "Security Guard & Protection Services",
+    shortTitle: "Security Solution",
+    tagline: "Trained Security Guards, Supervisors & Industrial Vigilance",
+    description:
+      "Background-verified, physically fit, and trained male and female security guards, armed guards (where legally authorised), and supervisors for factories, warehouses, corporate parks, and residential societies across Haryana and Delhi NCR.",
+    image: "/images/security-services.jpg",
+    iconName: "ShieldCheck",
+    highlights: [
+      "100% placement support for trained security guard applicants",
+      "Male & female guards, gatekeepers & patrolling supervisors",
+      "24/7 access control, CCTV & material gate-pass checks",
+      "Subject to applicable PSARA & state regulatory norms",
+    ],
+    roles: [
+      "Unarmed Security Guards (Male & Female)",
+      "Armed Guards (Where Legally Authorised)",
+      "Security Supervisors & Gatekeepers",
+      "Industrial & Warehouse Security",
+      "Residential Society & Mall Guards",
+      "Night Patrolling & Event Marshals",
+    ],
+    sectors: ["Factories & Warehouses", "Corporate Offices", "Residential Societies", "Malls & Hospitals"],
+    compliance: "Subject to PSARA Licence & State Regulations",
   },
   {
     id: "corporate-staff",
@@ -123,7 +151,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
     shortTitle: "Office Support",
     tagline: "Data Entry, Front-Desk, Peon & Dispatch Job Placements",
     description:
-      "Reliable placement for computer operators, receptionists, office boys, peons, and dispatch runners across corporate offices, banks, clinics, and institutions in Delhi NCR.",
+      "Reliable placement for computer operators, receptionists, office boys, peons, and dispatch runners across corporate offices, banks, clinics, and institutions in Haryana & Delhi NCR.",
     image: "/images/hero-skilled-labour.jpg",
     iconName: "Building2",
     highlights: [
@@ -140,7 +168,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
       "Office Administration Staff",
       "Pantry & Executive Hospitality Staff",
     ],
-    sectors: ["Corporate Offices", "IT Parks", "Educational Institutes", "Banks & Showrooms"],
+    sectors: ["Gurugram Cyber Hub", "Noida & Delhi Offices", "Educational Institutes", "Banks & Showrooms"],
     compliance: "Verified KYC, EPF, ESIC & Labour Law Compliant",
   },
   {
@@ -204,7 +232,7 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
     shortTitle: "Nursing Bureau",
     tagline: "Placement for GNM/B.Sc. Nurses, GDA & Ward Boys",
     description:
-      "Trusted healthcare staffing connecting qualified nurses, General Duty Assistants (GDA), and ward boys with multi-specialty hospitals, clinics, and home patient care.",
+      "Trusted healthcare staffing connecting qualified nurses, General Duty Assistants (GDA), and ward boys with multi-specialty hospitals, clinics, and home patient care across Haryana & Delhi NCR.",
     image: "/images/nursing-healthcare.jpg",
     iconName: "HeartPulse",
     highlights: [
@@ -229,59 +257,59 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
 export const INDUSTRIES: IndustrySector[] = [
   {
     id: "industrial",
-    title: "Industries & Factories",
+    title: "Haryana & NCR Factories",
     iconName: "Factory",
-    summary: "Skilled machine operators, welders, fitters, electricians, assembly helpers, and shift labour teams.",
-    roles: ["Machine Operators", "Factory Helpers", "Welders & Fitters", "Shift Supervisors"],
+    summary: "Skilled machine operators, welders, fitters, electricians, assembly helpers, and factory security.",
+    roles: ["Machine Operators", "Factory Helpers", "Welders & Fitters", "Gate Security"],
   },
   {
     id: "warehousing",
     title: "Warehousing & Logistics",
     iconName: "ShoppingBag",
-    summary: "Packers, pickers, barcode sorters, loaders/unloaders, and inventory dispatch coordinators.",
-    roles: ["Packers & Pickers", "Loaders & Unloaders", "Dispatch Staff", "Forklift Assistants"],
+    summary: "Packers, pickers, barcode sorters, loaders/unloaders, and warehouse security across NCR hubs.",
+    roles: ["Packers & Pickers", "Loaders & Unloaders", "Dispatch Staff", "Warehouse Guards"],
   },
   {
     id: "corporate",
     title: "Corporate Offices & IT Parks",
     iconName: "Building2",
-    summary: "Data entry operators, front-desk staff, office boys, mechanized housekeeping, and MEP technicians.",
-    roles: ["Office Support", "Facility Engineers", "Housekeeping", "Pantry & Peons"],
+    summary: "Data entry operators, front-desk staff, office boys, housekeeping, security, and MEP technicians.",
+    roles: ["Office Support", "Security Guards", "Facility Engineers", "Housekeeping"],
   },
   {
     id: "healthcare",
     title: "Hospitals & Healthcare",
     iconName: "Stethoscope",
-    summary: "GNM nurses, GDA attendants, ward boys, and infection-control sanitization teams.",
+    summary: "GNM nurses, GDA attendants, ward boys, hospital security, and sanitization teams.",
     roles: ["GNM / B.Sc. Nurses", "GDA Staff", "Ward Boys", "Sanitization Crew"],
   },
   {
     id: "residential",
     title: "Residential Societies & Townships",
     iconName: "Home",
-    summary: "Common-area housekeeping, gardeners, plumbers, electricians, and lift/DG maintenance staff.",
-    roles: ["Multi-Technicians", "Housekeeping", "Gardeners", "Plumbers & Electricians"],
+    summary: "24/7 gate security, common-area housekeeping, gardeners, plumbers, and electricians.",
+    roles: ["Society Security", "Multi-Technicians", "Housekeeping", "Plumbers & Electricians"],
   },
   {
     id: "education",
     title: "Schools & Universities",
     iconName: "GraduationCap",
-    summary: "Verified campus caretakers, lab assistants, office peons, drivers, and cleaning staff.",
-    roles: ["Lab & Office Peons", "Bus Drivers & Helpers", "Housekeeping", "Maintenance Staff"],
+    summary: "Verified campus guards, caretakers, lab assistants, office peons, drivers, and cleaning staff.",
+    roles: ["Campus Security", "Lab & Office Peons", "Bus Drivers & Helpers", "Housekeeping"],
   },
   {
     id: "hospitality",
     title: "Hotels & Hospitality",
     iconName: "UtensilsCrossed",
-    summary: "Stewards, room attendants, kitchen helpers, valet drivers, and engineering support.",
-    roles: ["Valet Drivers", "Stewards", "Room Attendants", "Kitchen Helpers"],
+    summary: "Stewards, room attendants, kitchen helpers, valet drivers, security concierge, and maintenance.",
+    roles: ["Valet Drivers", "Stewards", "Room Attendants", "Security Concierge"],
   },
   {
     id: "events",
     title: "Events & Construction Sites",
     iconName: "CalendarCheck",
-    summary: "Civil helpers, booth setup labour, hospitality runners, and rapid site cleanup crews.",
-    roles: ["Civil Helpers", "Setup Labour", "Hospitality Runners", "Cleanup Crew"],
+    summary: "Civil helpers, site security, booth setup labour, hospitality runners, and cleanup crews.",
+    roles: ["Civil Helpers", "Site Security", "Setup Labour", "Cleanup Crew"],
   },
 ];
 
@@ -289,27 +317,27 @@ export const WORKFLOW_STEPS = [
   {
     step: "01",
     title: "Requirement & Skill Mapping",
-    description: "We match your job skills (or company headcount) with exact shift timings and Delhi NCR locations.",
+    description: "We match your job skills (or company headcount) with exact shift timings across Haryana & Delhi NCR.",
   },
   {
     step: "02",
-    title: "Free Registration & Screening",
-    description: "Zero-fee candidate onboarding with practical trade tests for electricians, operators, and technicians.",
+    title: "Candidate Registration & Screening",
+    description: "Structured onboarding with practical trade tests for technicians, operators, labour, and security staff.",
   },
   {
     step: "03",
-    title: "Aadhaar KYC & Verification",
-    description: "100% Aadhaar, bank account, and address verification before site deployment.",
+    title: "Aadhaar KYC & Police Verification",
+    description: "100% Aadhaar, bank account, address, and police verification wherever required before deployment.",
   },
   {
     step: "04",
-    title: "Safety & PPE Orientation",
-    description: "Workplace safety briefing, PPE helmet/vest readiness, and client SOP induction.",
+    title: "Safety & Role Orientation",
+    description: "Workplace safety briefing, PPE helmet/vest readiness, security drills, and client SOP induction.",
   },
   {
     step: "05",
     title: "100% Job Placement in 48 Hrs",
-    description: "Direct joining letter and deployment at verified factories, warehouses, or corporate sites.",
+    description: "Direct joining letter and deployment at verified factories, warehouses, societies, or corporate sites.",
   },
   {
     step: "06",
@@ -319,17 +347,17 @@ export const WORKFLOW_STEPS = [
 ];
 
 export const COMPLIANCE_PILLARS = [
-  { code: "100% JOB", title: "100% Job Placement Support", detail: "Verified skilled & labour applicants receive guaranteed placement across active hiring sites." },
+  { code: "100% JOB", title: "100% Job Placement Support", detail: "Verified skilled, labour & security applicants receive guaranteed placement across active sites." },
   { code: "EPF / ESIC", title: "EPF, ESIC & Minimum Wages", detail: "Timely bank salary, minimum wages, EPF, and ESIC benefits wherever applicable." },
-  { code: "CLRA", title: "Contract Labour Compliance", detail: "Full adherence to Contract Labour (Regulation & Abolition) Act & state labour norms." },
-  { code: "ZERO FEE", title: "Free Worker Registration", detail: "Transparent onboarding with zero hidden charges for labour & skilled job seekers." },
+  { code: "PSARA / CLRA", title: "PSARA & Labour Law Compliance", detail: "Operations aligned with CLRA norms and PSARA regulations where applicable." },
+  { code: "KYC + PCC", title: "Verified Workforce Onboarding", detail: "Aadhaar, address, and police verification for safe, trustworthy site deployment." },
 ];
 
 export const OPEN_POSITIONS = [
   {
     id: "tech-mep",
     title: "Electrician / Welder / Fitter / HVAC Technician",
-    location: "Delhi, Burari, Noida & Gurugram",
+    location: "Gurugram, Manesar, Faridabad, Noida & Delhi",
     type: "Full-Time • 100% Job Placement",
     experience: "ITI / 1+ Year (Helpers Also Welcome)",
     salary: "₹18,000 – ₹30,000 / month + OT + PF/ESIC",
@@ -338,7 +366,7 @@ export const OPEN_POSITIONS = [
   {
     id: "ind-op",
     title: "CNC / Machine Operator & Factory Helper",
-    location: "Noida, Greater Noida, Bawana & Bhiwadi",
+    location: "IMT Manesar, Sonipat, Panipat, Bawana & Noida",
     type: "8-Hr / 12-Hr Shifts • Immediate Joining",
     experience: "Freshers & Experienced Both Welcome",
     salary: "₹16,500 – ₹25,000 / month + Overtime + PF",
@@ -347,34 +375,34 @@ export const OPEN_POSITIONS = [
   {
     id: "wh-labour",
     title: "Warehouse Packer, Picker, Loader & Unloader",
-    location: "Delhi NCR E-Commerce & Logistics Hubs",
+    location: "Gurugram, Bahadurgarh, Faridabad & Delhi NCR",
     type: "Full-Time / Rotational Shifts",
     experience: "0–3 Years (Freshers Welcome)",
     salary: "₹15,500 – ₹21,000 / month + PF/ESIC",
     badge: "100% Job Guarantee",
   },
   {
+    id: "sec-guard",
+    title: "Security Guard & Supervisor (Male & Female)",
+    location: "Haryana (Gurugram, Faridabad) & Delhi NCR",
+    type: "Full-Time / 8-Hr & 12-Hr Shifts",
+    experience: "0–3 Years (Ex-Servicemen Welcome)",
+    salary: "₹16,000 – ₹26,000 / month + PF/ESIC",
+    badge: "100% Job Guarantee",
+  },
+  {
     id: "const-labour",
     title: "Construction Helper, Mason & Site Labour",
-    location: "Delhi, Noida, Gurugram & Faridabad",
+    location: "Gurugram, Faridabad, Noida & Delhi",
     type: "Day Shift • Weekly / Monthly Payout",
     experience: "0–5 Years",
     salary: "As per Minimum Wages + Safety PPE",
     badge: "100% Job Guarantee",
   },
   {
-    id: "office-sup",
-    title: "Data Entry Operator / Office Boy / Driver",
-    location: "Central Delhi, Burari, Noida & Gurugram",
-    type: "Day Shift",
-    experience: "0–2 Years",
-    salary: "₹15,000 – ₹24,000 / month + PF/ESIC",
-    badge: "100% Job Guarantee",
-  },
-  {
-    id: "hk-nurse",
-    title: "Housekeeping, Pantry & GDA / Ward Boy",
-    location: "Delhi & Noida Offices / Hospitals",
+    id: "office-hk",
+    title: "Office Support, Housekeeping & GDA Nursing Staff",
+    location: "Delhi, Burari, Gurugram & Noida",
     type: "Day / 12-Hr Rotational Shifts",
     experience: "0–2 Years",
     salary: "₹15,000 – ₹26,000 / month + PF/ESIC",

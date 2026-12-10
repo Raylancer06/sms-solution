@@ -137,6 +137,7 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
                 >
                   <option>Skilled &amp; Technical Manpower Supply</option>
                   <option>Industrial, Warehouse &amp; General Labour</option>
+                  <option>Security Guard &amp; Protection Services</option>
                   <option>Corporate &amp; Office Support Staffing</option>
                   <option>Integrated Facility Management (IFM)</option>
                   <option>Corporate Housekeeping &amp; Cleaning</option>

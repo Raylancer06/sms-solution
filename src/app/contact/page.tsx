@@ -49,7 +49,7 @@ export default function ContactPage() {
                   <div>
                     <div className="font-semibold text-navy-900">Phone &amp; 24/7 Ops</div>
                     <div className="font-mono text-slate-700">{COMPANY.phone}</div>
-                    <div className="font-mono text-slate-600">{COMPANY.mobile}</div>
+                    <div className="font-mono text-slate-600">{COMPANY.secondaryPhone}</div>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">

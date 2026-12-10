@@ -47,7 +47,7 @@ export function Navbar() {
             </span>
             <span className="hidden md:inline-flex items-center gap-1.5 text-slate-300">
               <MapPin className="w-3.5 h-3.5 text-orange-500" />
-              Burari, New Delhi &bull; Noida &bull; Delhi NCR &amp; Pan-India
+              Haryana (Gurugram, Faridabad, Manesar) &amp; Delhi NCR
             </span>
           </div>
           <div className="flex items-center gap-4 sm:gap-6 shrink-0">
@@ -57,6 +57,12 @@ export function Navbar() {
             >
               <Phone className="w-3.5 h-3.5 text-orange-500" />
               {COMPANY.phone}
+            </a>
+            <a
+              href={`tel:${COMPANY.secondaryPhone.replace(/\s+/g, "")}`}
+              className="hidden lg:inline-flex items-center gap-1.5 font-mono text-slate-300 hover:text-orange-400 transition-colors"
+            >
+              {COMPANY.secondaryPhone}
             </a>
             <a
               href={`mailto:${COMPANY.email}`}

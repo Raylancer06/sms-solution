@@ -7,15 +7,15 @@ import { COMPANY } from "@/data/siteData";
 
 const QUICK_TOPICS = [
   "Apply for Skilled / Labour Job (100% Job)",
-  "Electrician / Welder / Operator Job",
-  "Warehouse Packer / Loader Job",
-  "Hire Manpower / Labour for Company",
+  "Apply for Security Guard Job (100% Job)",
+  "Warehouse / Factory Helper Job in Haryana & NCR",
+  "Hire Manpower / Security for Company",
 ];
 
 export function WhatsAppWidget() {
   const [open, setOpen] = useState(false);
   const [message, setMessage] = useState(
-    "Hello Skilled Manpower Solution, I want to apply for a skilled/labour job (100% placement)."
+    "Hello Skilled Manpower and Security Solution, I want to apply for a job (100% placement)."
   );
 
   // Strip non-digits for wa.me link (e.g. +91 98100 45678 -> 919810045678)

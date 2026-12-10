@@ -6,20 +6,20 @@ import { WhatsAppWidget } from "@/components/WhatsAppWidget";
 
 export const metadata: Metadata = {
   title: {
-    default: "Skilled Manpower Solution — Manpower, Labour & Facility Services in Delhi NCR",
-    template: "%s | Skilled Manpower Solution",
+    default: "Skilled Manpower and Security Solution — Jobs & Workforce in Haryana & Delhi NCR",
+    template: "%s | Skilled Manpower and Security Solution",
   },
   description:
-    "Skilled Manpower Solution provides skilled technicians, industrial & warehouse labour, corporate office support staff, housekeeping, nursing bureau, and facility management across Delhi, Burari, Noida, Delhi NCR & Pan-India.",
+    "Skilled Manpower and Security Solution provides 100% job placement for skilled technicians, factory & warehouse labour, security guards, office staff, housekeeping, and nursing bureau across Haryana (Gurugram, Faridabad, Manesar, Sonipat) and Delhi NCR.",
   keywords: [
-    "Skilled Manpower Solution",
-    "Manpower supply company in Delhi NCR",
-    "Industrial labour supplier in Delhi",
-    "Warehouse labour supply Noida",
-    "Housekeeping services in Delhi NCR",
-    "Nursing bureau in Delhi",
-    "Facility management company",
-    "Contractual manpower services",
+    "Skilled Manpower and Security Solution",
+    "Manpower jobs in Haryana",
+    "Labour jobs in Delhi NCR",
+    "Security guard agency in Gurugram and Faridabad",
+    "Factory helper jobs in Manesar and Noida",
+    "Warehouse packer jobs in Haryana",
+    "Security guard jobs in Delhi NCR",
+    "Facility management and housekeeping Haryana",
   ],
 };
 

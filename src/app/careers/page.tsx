@@ -29,13 +29,13 @@ export default function CareersPage() {
           <FadeUp className="max-w-3xl space-y-4">
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-500/20 border border-orange-500/40 text-orange-300 text-xs font-semibold">
               <Briefcase className="w-4 h-4 text-orange-400" />
-              100% Job Placement Guarantee &bull; Free Registration
+              100% Job Placement Guarantee &bull; Haryana &amp; Delhi NCR
             </span>
             <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight">
-              Apply for Skilled &amp; Labour Jobs — Get 100% Job Placement
+              Apply for Skilled, Labour &amp; Security Jobs — Get 100% Placed
             </h1>
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-              Register free today with {COMPANY.name}. Verified skilled workers and labour applicants get 100% job placement within 48 hours with timely bank-credited salaries, EPF &amp; ESIC benefits across Delhi NCR.
+              Register today with {COMPANY.name}. Verified skilled workers, labour, and security applicants get 100% job placement within 48 hours with timely bank-credited salaries, EPF &amp; ESIC benefits across Haryana and Delhi NCR.
             </p>
           </FadeUp>
         </div>

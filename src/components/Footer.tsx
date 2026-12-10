@@ -98,8 +98,8 @@ export function Footer() {
                   <a href={`tel:${COMPANY.phone.replace(/\s+/g, "")}`} className="hover:text-orange-400 block">
                     {COMPANY.phone}
                   </a>
-                  <a href={`tel:${COMPANY.mobile.replace(/\s+/g, "")}`} className="hover:text-orange-400 text-xs text-slate-400 block">
-                    {COMPANY.mobile} (24/7 Ops)
+                  <a href={`tel:${COMPANY.secondaryPhone.replace(/\s+/g, "")}`} className="hover:text-orange-400 text-xs text-slate-400 block">
+                    {COMPANY.secondaryPhone} (24/7 Desk)
                   </a>
                 </div>
               </li>
@@ -114,12 +114,24 @@ export function Footer() {
         </div>
 
         {/* Bottom Strip */}
-        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>
-            &copy; {new Date().getFullYear()} {COMPANY.name} ({COMPANY.fullName}). All rights reserved.
+            &copy; {new Date().getFullYear()} {COMPANY.name}. All rights reserved.
           </p>
-          <p>
+          <p className="text-center">
             Serving {COMPANY.coverage}
+          </p>
+          <p className="text-slate-400">
+            Designed &amp; Developed by{" "}
+            <a
+              href="https://raylancer.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-orange-400 hover:text-orange-300 font-semibold underline underline-offset-2"
+            >
+              Raylancer Services
+            </a>{" "}
+            (raylancer.com)
           </p>
         </div>
       </div>
